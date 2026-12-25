@@ -33,7 +33,7 @@
     "babel-preset-stage-2": "^6.24.1",
     "babel-polyfill": "^6.26.0",
     "oidc-client": "^1.5.2",
-    "axios": "^0.18.0",
+    "axios": "^0.36.0",
     "copy-webpack-plugin": "^4.5.2",
     "bootstrap-vue": "^2.0.0-rc.11",
     "vee-validate": "^2.1.0-beta.7",
